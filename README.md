@@ -2,8 +2,6 @@
 
 Welcome to my personal portfolio repository! This is a modern, responsive, and highly interactive single-page developer portfolio showcasing my engineering projects, skills, and contact details.
 
-🌐 **Live Demo:** [https://iamarun0708.github.io/portfolio/](https://iamarun0708.github.io/portfolio/)
-
 ---
 
 ## 🛠️ Built With
